@@ -8,7 +8,7 @@ description = "Compose other forge tools' outputs into weekly / monthly / quarte
 repository = "https://github.com/pleme-io/cadence-forge"
 
 [dependencies]
-forge-core = { path = "../forge-core" }
+forge-core = "0.1"
 clap = { version = "4.5", features = ["derive", "env"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_yaml = "0.9"
