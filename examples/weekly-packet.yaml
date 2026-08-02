@@ -1,0 +1,61 @@
+id: weekly_finops_packet
+title: "Weekly FinOps Review — Week 19, 2026"
+audience: engineering + program
+cadence: weekly
+
+sections:
+  - id: tl_dr
+    heading: Executive Summary
+    source:
+      type: file
+      path: sections/exec-summary.md
+
+  - id: trend
+    heading: Cost-center trend (last 4 months)
+    description: Where each cost center sits and where it's going. Sparkline shape is the headline.
+    source:
+      type: forge_output
+      path: sections/cost-trend.txt
+      tool: showback-forge trend
+
+  - id: anomalies
+    heading: Anomalies fired this week
+    description: Every disposition the program owes follow-up on.
+    source:
+      type: forge_output
+      path: sections/anomalies.txt
+      tool: anomaly-forge detect
+
+  - id: rightsize
+    heading: Rightsizing recommendations
+    description: Pre-validated multi-signal candidates. Open PRs for accepted recommendations.
+    source:
+      type: forge_output
+      path: sections/rightsize.txt
+      tool: rightsize-forge analyze
+
+  - id: commitment
+    heading: Commitment portfolio status
+    description: Layered portfolio vs measured baseline. Foundation under-committed; bedrock recommendation is the quarterly buy.
+    source:
+      type: forge_output
+      path: sections/commitment.txt
+      tool: commitment-forge analyze
+
+  - id: unit_econ
+    heading: Unit economics
+    description: The truth-telling metrics. Cost-per-customer is what matters for the business model.
+    source:
+      type: forge_output
+      path: sections/unit-econ.txt
+      tool: unit-econ-forge compute
+
+  - id: next_steps
+    heading: Next steps
+    source:
+      type: inline
+      text: |
+        - Open PRs for rightsize recommendations on svc-batch-1 and svc-read-replica-eu (joint $153/mo).
+        - Quarterly: commit the $4.19/hr bedrock + $5.20/hr foundation layers (combined $33.8k/yr saving).
+        - Investigate the critical anomaly; dispositioned in #finops-alerts.
+        - cc-observability is down -32.1% on the back of OBS-3 sampling work — celebrate the trend.

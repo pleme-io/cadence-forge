@@ -1,0 +1,3 @@
+anomalies: 2 total (1 critical, 1 warn, 0 info)
+  [WARN] tenant_daily_pct  bucket=2026-01-04  tenant=tenant-a: cost $25.00 > baseline_mean $10.50 by 138.1% (threshold: +30.0%)
+  [CRITICAL] total_daily_critical  bucket=2026-01-04  __total__=__total__: cost $30.00 > baseline_mean $15.50 by 93.5% (threshold: +50.0%)

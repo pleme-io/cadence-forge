@@ -1,0 +1,8 @@
+cost_center-by-period trend over 4 periods of 1mo
+  cost_center                  current    previous   delta_usd   delta_%  sparkline
+  ----------------------------------------------------------------------------------
+  cc-platform                  4303.05     4756.27     -453.22     -9.5%  ▇██▇
+  cc-data                      2446.35     2281.77     +164.58     +7.2%  ▆█▇█
+  cc-api                       1932.21     2159.28     -227.07    -10.5%  ▇██▇
+  cc-observability             1848.61     2723.20     -874.59    -32.1%  ██▇▅
+  cc-cicd                       686.07      819.02     -132.95    -16.2%  ▇█▇▆

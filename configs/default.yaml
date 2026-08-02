@@ -1,0 +1,13 @@
+# cadence-forge — reference packet specs.
+#
+# Real org packets are tuned to the org's review cadence and content
+# preferences. These show the shape.
+
+# Use this directly, or as a starting point for org-specific packet specs:
+#   cadence-forge render /path/to/your-packet.yaml
+#
+# Section sources can be:
+#   - inline:        { type: inline, text: "..." }
+#   - file:          { type: file, path: ./section.md }
+#   - json_file:     { type: json_file, path: ./report.json }     (wrap in ```json)
+#   - forge_output:  { type: forge_output, path: ./out.txt, tool: showback-forge trend }

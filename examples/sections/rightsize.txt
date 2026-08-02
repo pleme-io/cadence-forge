@@ -1,0 +1,9 @@
+recommendations: 2 (3 skipped)  est. monthly savings: $153.30
+  resource                              current         proposed          monthly_save   peak_used
+  svc-read-replica-eu                   2xlarge         xlarge                  102.20  cpu=51.6% mem=64.3%
+  svc-batch-1                           xlarge          large                    51.10  cpu=38.4% mem=49.9%
+
+skipped (3):
+  - svc-gateway-master: master_region resource preserved by policy
+  - svc-auth-critical: criticality T0 preserved by policy (threshold: at-or-above T0)
+  - svc-hot: already on smallest fitting shape (medium hourly $0.0350)
